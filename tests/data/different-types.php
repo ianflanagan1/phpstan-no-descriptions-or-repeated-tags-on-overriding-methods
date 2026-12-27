@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpstanRules\RedundantInheritedPhpdoc\Tests\data\DifferentTypes;
+namespace IanFlanagan\PhpstanRules\NoDescriptionsOrRepeatedTagsOnOverridingMethods\Tests\data\DifferentTypes;
 
 use LogicException;
 use RuntimeException;

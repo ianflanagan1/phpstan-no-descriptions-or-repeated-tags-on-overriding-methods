@@ -1,5 +1,5 @@
 {
-    "name": "ianflanagan1/phpstan-redundant-inherited-phpdoc",
+    "name": "ianflanagan1/phpstan-no-descriptions-or-repeated-tags-on-overriding-methods",
     "description": "A PHPStan rule that reports PHPDoc on an overriding method that repeats what it already inherits from the parent method, and descriptions that belong on the parent.",
     "type": "phpstan-extension",
     "license": "MIT",
@@ -19,12 +19,12 @@
     },
     "autoload": {
         "psr-4": {
-            "IanFlanagan\\PhpstanRules\\RedundantInheritedPhpdoc\\": "src/"
+            "IanFlanagan\\PhpstanRules\\NoDescriptionsOrRepeatedTagsOnOverridingMethods\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "IanFlanagan\\PhpstanRules\\RedundantInheritedPhpdoc\\Tests\\": "tests/"
+            "IanFlanagan\\PhpstanRules\\NoDescriptionsOrRepeatedTagsOnOverridingMethods\\Tests\\": "tests/"
         },
         "classmap": [
             "tests/data/"

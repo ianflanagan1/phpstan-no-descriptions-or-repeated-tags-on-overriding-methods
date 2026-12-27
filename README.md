@@ -1,18 +1,18 @@
-# phpstan-redundant-inherited-phpdoc
+# phpstan-no-descriptions-or-repeated-tags-on-overriding-methods
 
 A PHPStan rule that reports PHPDoc on an overriding method that repeats what it already inherits from the parent method, and descriptions that belong on the parent.
 
 ## Installation
 
 ```sh
-composer require --dev ianflanagan1/phpstan-redundant-inherited-phpdoc
+composer require --dev ianflanagan1/phpstan-no-descriptions-or-repeated-tags-on-overriding-methods
 ```
 
 With [phpstan/extension-installer](https://github.com/phpstan/extension-installer) the rule is enabled automatically. Otherwise, include it in your `phpstan.neon`:
 
 ```neon
 includes:
-    - vendor/ianflanagan1/phpstan-redundant-inherited-phpdoc/rules.neon
+    - vendor/ianflanagan1/phpstan-no-descriptions-or-repeated-tags-on-overriding-methods/rules.neon
 ```
 
 Requires PHP 8.3+ and PHPStan 2.1+.

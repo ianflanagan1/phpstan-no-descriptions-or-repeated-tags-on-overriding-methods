@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpstanRules\RedundantInheritedPhpdoc\Tests\data\InheritDoc;
+namespace IanFlanagan\PhpstanRules\NoDescriptionsOrRepeatedTagsOnOverridingMethods\Tests\data\InheritDoc;
 
 interface Cache
 {

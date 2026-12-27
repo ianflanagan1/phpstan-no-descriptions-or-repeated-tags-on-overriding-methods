@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpstanRules\RedundantInheritedPhpdoc\Tests\data\ParentClassAndInterface;
+namespace IanFlanagan\PhpstanRules\NoDescriptionsOrRepeatedTagsOnOverridingMethods\Tests\data\ParentClassAndInterface;
 
 abstract class Base
 {

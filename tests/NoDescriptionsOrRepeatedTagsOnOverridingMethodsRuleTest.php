@@ -2,20 +2,20 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpstanRules\RedundantInheritedPhpdoc\Tests;
+namespace IanFlanagan\PhpstanRules\NoDescriptionsOrRepeatedTagsOnOverridingMethods\Tests;
 
-use IanFlanagan\PhpstanRules\RedundantInheritedPhpdoc\RedundantInheritedPhpdocRule;
+use IanFlanagan\PhpstanRules\NoDescriptionsOrRepeatedTagsOnOverridingMethods\NoDescriptionsOrRepeatedTagsOnOverridingMethodsRule;
 use Override;
 use PHPStan\Rules\Rule;
 use PHPStan\Testing\RuleTestCase;
 use PHPStan\Type\FileTypeMapper;
 
 /**
- * @extends RuleTestCase<RedundantInheritedPhpdocRule>
+ * @extends RuleTestCase<NoDescriptionsOrRepeatedTagsOnOverridingMethodsRule>
  */
-class RedundantInheritedPhpdocRuleTest extends RuleTestCase
+class NoDescriptionsOrRepeatedTagsOnOverridingMethodsRuleTest extends RuleTestCase
 {
-    protected const string DATA = 'IanFlanagan\PhpstanRules\RedundantInheritedPhpdoc\Tests\data';
+    protected const string DATA = 'IanFlanagan\PhpstanRules\NoDescriptionsOrRepeatedTagsOnOverridingMethods\Tests\data';
 
     public function test_a_param_tag_repeating_the_inherited_type_is_reported_matching_parameters_by_position(): void
     {
@@ -111,7 +111,7 @@ class RedundantInheritedPhpdocRuleTest extends RuleTestCase
     #[Override]
     protected function getRule(): Rule
     {
-        return new RedundantInheritedPhpdocRule(self::getContainer()->getByType(FileTypeMapper::class));
+        return new NoDescriptionsOrRepeatedTagsOnOverridingMethodsRule(self::getContainer()->getByType(FileTypeMapper::class));
     }
 
     protected static function paramMessage(string $name, string $parent): string

@@ -1,2 +1,2 @@
 rules:
-    - IanFlanagan\PhpstanRules\RedundantInheritedPhpdoc\RedundantInheritedPhpdocRule
+    - IanFlanagan\PhpstanRules\NoDescriptionsOrRepeatedTagsOnOverridingMethods\NoDescriptionsOrRepeatedTagsOnOverridingMethodsRule

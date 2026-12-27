@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpstanRules\RedundantInheritedPhpdoc;
+namespace IanFlanagan\PhpstanRules\NoDescriptionsOrRepeatedTagsOnOverridingMethods;
 
 use Override;
 use PhpParser\Node;
@@ -47,7 +47,7 @@ use PHPStan\Type\Type;
  *
  * @implements Rule<InClassMethodNode>
  */
-final readonly class RedundantInheritedPhpdocRule implements Rule
+final readonly class NoDescriptionsOrRepeatedTagsOnOverridingMethodsRule implements Rule
 {
     public function __construct(
         private FileTypeMapper $fileTypeMapper,
